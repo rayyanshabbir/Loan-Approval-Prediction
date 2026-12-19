@@ -205,7 +205,7 @@ Through this project, I gained practical experience in:
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Mohammed Rayyan Shabbir**
 
-Aspiring Machine Learning / Data Science Enthusiast
+
 
